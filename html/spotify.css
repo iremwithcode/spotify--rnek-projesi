@@ -1,0 +1,45 @@
+body{
+    
+  /* 1. Gradyan (Renk Geçişi) Kodu */
+  /* Yukarıdan aşağıya, koyu yeşilden daha koyu bir siyaha geçiş */
+  background-image: linear-gradient(to bottom, #0f3423, #061810);
+  background-attachment: fixed;
+
+}
+
+.one{
+    background-color: rgba(41, 37, 37, 0.5); /* Yarı saydam siyah arka plan */
+    width:600px;
+    height: 150px;
+    border-radius: 15px; /* Köşeleri yuvarlatır */
+   display: flex;
+    margin-top: 200px;
+    margin-left: 300px;
+    border: 2px solid #01200cbd; /* Spotify yeşili kenarlık */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Hafif gölge efekti */
+}
+img{
+    padding-top: 25px;
+    border-radius: 16px; /* Köşeleri yuvarlatır */
+    width: 100px;
+    height: 100px;
+    padding-left: 10px;
+}
+h2{
+    padding-left: 20px;
+    padding-top: 20px;
+}
+h4{
+    padding-left: 20px;
+    padding-top: 3px;
+}
+i{
+    display: flex;
+    padding-top: 75px;
+    padding-left: 200px;
+}
+i:hover{
+    cursor: pointer;
+    color: #1DB954; /* Spotify yeşili */
+    animation: 0.3s;
+}
